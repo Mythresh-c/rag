@@ -1,0 +1,43 @@
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Virtual environment ────────────────────────────────────────────────────────
+venv/
+.venv/
+env/
+ENV/
+
+# ── Environment / secrets ──────────────────────────────────────────────────────
+.env
+.env.*
+*.key
+secrets.json
+
+# ── ChromaDB / vector store data ──────────────────────────────────────────────
+rag_pipeline/chroma_db/
+
+# ── Uploaded / processed documents ────────────────────────────────────────────
+rag_pipeline/data/
+
+# ── Streamlit ──────────────────────────────────────────────────────────────────
+.streamlit/
+
+# ── IDE / OS ───────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
+
+# ── Logs / temp ────────────────────────────────────────────────────────────────
+*.log
+*.tmp
+*.cache

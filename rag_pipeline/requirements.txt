@@ -1,0 +1,47 @@
+# ============================================
+# Enterprise Knowledge Worker RAG Pipeline
+# Requirements - Pinned Versions
+# ============================================
+
+# --- Core LangChain Framework ---
+langchain==0.3.25
+langchain-community==0.3.24
+langchain-core>=0.3.60
+langchain-text-splitters==0.3.8
+
+# --- LLM Provider Integrations ---
+langchain-groq==0.3.2
+langchain-ollama==0.3.3
+langchain-huggingface==0.1.2
+
+# --- Vector Store ---
+chromadb==0.6.3
+
+# --- Embeddings ---
+sentence-transformers==3.4.1
+
+# --- API & Server ---
+fastapi==0.115.12
+uvicorn[standard]==0.34.2
+python-multipart==0.0.20
+
+# --- Frontend ---
+streamlit==1.44.1
+
+# --- PDF Processing ---
+pypdf==5.5.0
+
+# --- Search & Retrieval ---
+rank-bm25==0.2.2
+
+# --- Environment & Config ---
+python-dotenv==1.1.0
+
+# --- Groq SDK ---
+groq==0.25.0
+
+# --- HTTP Client (Streamlit -> FastAPI) ---
+requests==2.32.3
+
+# --- Data Handling ---
+pandas==2.2.3
